@@ -2,17 +2,17 @@
 
 ## Hi, I'm [Naveen Jaisankar](https://github.com/naveenitro)
 
-I work in DevSecOps and applied AI. Most days you'll find me in a Linux terminal, writing Python or TypeScript.
+I work in IT Engineering Platforms. Interested topics - DevSecOps and applied AI. Most days you'll find me in a Linux terminal, orchestrating agents and scaling engineering practices across the developer community.
 
-As a DevSecOps practice lead, I spent a lot of time helping developers make sense of security alerts. One change I liked was bringing those alerts into the editor. Developers could see the vulnerable code and try a fix without switching tools.
+I spent a lot of time helping developers make sense of security alerts. One change I liked was converting those alerts into PRs. Developers could see the vulnerable code and try a fix without switching tools.
 
-Lately, I've been building tools to see how much time I actually save with coding agents. If I spend an hour reviewing and fixing a change the agent made in five minutes, that hour counts too.
+Lately, I've been building tools to see how much time I actually save with coding agents in engineering tasks and deliver quality outcomes. If I spend an hour reviewing and fixing a change the agent made in five minutes, that hour counts too.
 
-I'm also interested in the security side of running agents on AWS. I like giving each task its own workspace and limiting which files and services the agent can access.
+I'm also interested in the security side of running agents on K8s. I like giving each task its own context & workspace and limiting which files and services the agent can access.
 
 ### What I’m exploring
 
-- **AI security.** How little access can we give a coding agent and still let it do useful work?
+- **Applying AI & it's security.** How little access can we give a coding agent and still let it do useful work?
 - **Developer tools.** Can we compare results across coding agents without collecting private conversations?
 - **Cloud automation.** How can we give each task an isolated workspace that disappears when the work ends?
 
